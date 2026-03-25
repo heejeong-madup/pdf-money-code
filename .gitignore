@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.log
+*.err.log
+*.out.log
+
+# local secrets
+api_key.txt
+.env
+
+# generated outputs
+output/
+slack_jobs/
+tools/
+ltunnel.log
+ltunnel.err.log
+
+# local editor settings
+.vscode/
+
+# local samples
+input/
