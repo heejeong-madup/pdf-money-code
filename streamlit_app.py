@@ -14,7 +14,7 @@ from campaign_analyzer_ai_v3_final import ImprovedHybridAnalyzer
 from runtime_utils import load_api_key
 
 
-APP_TITLE = "Money Code Analyzer"
+APP_TITLE = "삼성증권 정산용 파일"
 SUPPORTED_UPLOAD_TYPES = ["pdf", "png", "jpg", "jpeg"]
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg"}
 EXCEL_SUFFIXES = {".xlsx", ".xls"}
@@ -173,8 +173,8 @@ def render_header() -> None:
         }
         </style>
         <div class="hero">
-            <h1>Money Code Analyzer</h1>
-            <p>Upload PDF or image files, review the generated results, and download only the formats you want.</p>
+            <h1>삼성증권 정산용 파일</h1>
+            <p>PDF 또는 이미지 파일을 업로드하고, 정산용 결과물을 검토한 뒤 필요한 형식만 내려받을 수 있습니다.</p>
         </div>
         """,
         unsafe_allow_html=True,
