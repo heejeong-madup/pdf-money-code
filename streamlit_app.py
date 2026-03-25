@@ -208,14 +208,7 @@ def render_sidebar(default_ai_enabled: bool) -> tuple[bool, str | None]:
             st.info("Without an API key, image analysis automatically falls back to OCR mode.")
 
         st.markdown("---")
-        st.markdown("**Required Local Tools**")
-        st.markdown("- `Tesseract OCR`")
-        st.markdown("- `Poppler`")
-        st.markdown("- Python packages in `requirements.txt`")
-
-        st.markdown("---")
-        st.markdown("**Run Command**")
-        st.code("streamlit run streamlit_app.py", language="bash")
+        st.caption("Use the app by uploading files and downloading the generated outputs below.")
 
     return use_ai, api_key_input or api_key_detected
 
